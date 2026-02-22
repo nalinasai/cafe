@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Aroma - Order</title>
+    <link rel="stylesheet" href="cafe.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">Café Aroma</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="order.html">Order</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- ORDER SECTION -->
+    <section id="order" class="order">
+        <div class="container">
+            <h2 class="section-title">Online Order</h2>
+            <p class="section-subtitle">Fill in your details to place the order</p>
+
+            <div class="order-card">
+                <form action="payment.html" method="GET">
+
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" name="customer_name" placeholder="Enter your full name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" name="phone" placeholder="07XXXXXXXX" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Delivery Address</label>
+                        <textarea name="address" rows="3" placeholder="No, Street Name, City" required></textarea>
+                    </div>
+
+                    <!-- ITEM SELECTION WITH IMAGES -->
+                    <div class="form-group">
+                        <label>Select Your Items</label>
+
+                        <details class="item-selector">
+                            <summary class="select-items-btn">
+                                🍽️ Click to Select Items from Menu
+                            </summary>
+
+                            <div class="items-grid">
+
+                                <!-- Item 1 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item1" name="items" value="espresso">
+                                    <label for="item1" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400"
+                                            alt="Espresso">
+                                        <div class="item-info">
+                                            <h4>Espresso</h4>
+                                            <p class="item-price">$3.50</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                                <!-- Item 2 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item2" name="items" value="cappuccino">
+                                    <label for="item2" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400"
+                                            alt="Cappuccino">
+                                        <div class="item-info">
+                                            <h4>Cappuccino</h4>
+                                            <p class="item-price">$4.50</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                                <!-- Item 3 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item3" name="items" value="latte">
+                                    <label for="item3" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1561882468-9110e03e0f78?w=400"
+                                            alt="Caramel Latte">
+                                        <div class="item-info">
+                                            <h4>Caramel Latte</h4>
+                                            <p class="item-price">$5.50</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                                <!-- Item 4 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item4" name="items" value="coldbrew">
+                                    <label for="item4" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1517487881594-2787fef5ebf7?w=400"
+                                            alt="Cold Brew">
+                                        <div class="item-info">
+                                            <h4>Cold Brew</h4>
+                                            <p class="item-price">$4.00</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                                <!-- Item 5 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item5" name="items" value="mocha">
+                                    <label for="item5" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1607260550778-aa9d29444ce1?w=400"
+                                            alt="Mocha">
+                                        <div class="item-info">
+                                            <h4>Mocha</h4>
+                                            <p class="item-price">$5.00</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                                <!-- Item 6 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item6" name="items" value="croissant">
+                                    <label for="item6" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400"
+                                            alt="Croissant">
+                                        <div class="item-info">
+                                            <h4>Croissant</h4>
+                                            <p class="item-price">$3.50</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                                <!-- Item 7 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item7" name="items" value="avocado-toast">
+                                    <label for="item7" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1588137378633-dea1336ce1e2?w=400"
+                                            alt="Avocado Toast">
+                                        <div class="item-info">
+                                            <h4>Avocado Toast</h4>
+                                            <p class="item-price">$8.50</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                                <!-- Item 8 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item8" name="items" value="muffin">
+                                    <label for="item8" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1607958996333-41aef7caefaa?w=400"
+                                            alt="Blueberry Muffin">
+                                        <div class="item-info">
+                                            <h4>Blueberry Muffin</h4>
+                                            <p class="item-price">$4.00</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                                <!-- Item 9 -->
+                                <div class="menu-card">
+                                    <input type="checkbox" id="item9" name="items" value="sandwich">
+                                    <label for="item9" class="item-label">
+                                        <img src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400"
+                                            alt="Sandwich">
+                                        <div class="item-info">
+                                            <h4>Club Sandwich</h4>
+                                            <p class="item-price">$10.00</p>
+                                        </div>
+                                        <div class="checkmark">✓</div>
+                                    </label>
+                                </div>
+
+                            </div>
+                        </details>
+
+                        <p class="help-text">Click the box above to select multiple items</p>
+                    </div>
+
+                    <!-- PAYMENT METHOD -->
+                    <div class="form-group">
+                        <label>Payment Method</label>
+
+                        <div class="payment-selection">
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="cash" checked>
+                                <span>💵 Cash on Delivery</span>
+                            </label>
+
+                            <label class="payment-option">
+                                <input type="radio" name="payment" value="card">
+                                <span>💳 Card Payment</span>
+                            </label>
+                        </div>
+
+                        <p class="help-text">
+                            *If Card Payment is selected, you will be redirected to payment page.
+                        </p>
+                    </div>
+
+                    <button class="order-btn" type="submit">
+                        Proceed to Confirm Order
+                    </button>
+
+                </form>
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
