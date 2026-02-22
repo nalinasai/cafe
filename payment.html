@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Secure Card Payment | Café Aroma</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="cafe.css">
+</head>
+
+<body>
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">CAFÉ AROMA</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="order.html">Back to Order</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="page-content">
+        <section class="payment-section">
+            <div class="container">
+                <h2 class="section-title">Card Payment</h2>
+                <p class="section-subtitle">Secure 256-bit encrypted transaction</p>
+
+                <div class="payment-card">
+                    <div class="card-visual">
+                        <div class="card-chip"></div>
+                        <div class="card-number-display" id="displayNum">**** **** **** ****</div>
+                        <div
+                            style="display: flex; justify-content: space-between; margin-top: 1rem; font-size: 0.9rem; color: #fff;">
+                            <span id="displayName">CARDHOLDER NAME</span>
+                            <span id="displayExpiry">MM/YY</span>
+                        </div>
+                    </div>
+
+                    <form id="paymentForm">
+                        <div class="form-group">
+                            <label for="cardname">Cardholder Name</label>
+                            <input type="text" id="cardname" placeholder="Name on card" required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cardnum">Card Number</label>
+                            <input type="text" id="cardnum" placeholder="0000 0000 0000 0000" maxlength="19"
+                                inputmode="numeric" required>
+                        </div>
+
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="expiry">Expiry Date</label>
+                                <input type="text" id="expiry" placeholder="MM/YY" maxlength="5" inputmode="numeric"
+                                    required>
+                            </div>
+                            <div class="form-group">
+                                <label for="cvv">CVV</label>
+                                <input type="password" id="cvv" placeholder="***" maxlength="3" inputmode="numeric"
+                                    required>
+                            </div>
+                        </div>
+
+                        <button type="submit" class="order-btn">Pay & Confirm Order</button>
+
+                        <div style="text-align: center; margin-top: 1.5rem;">
+                            <a href="index.html" style="color: #777; text-decoration: none; font-size: 0.9rem;">Cancel
+                                Transaction</a>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Café Aroma. Your security is our priority.</p>
+    </footer>
+
+
+</body>
+
+</html>
